@@ -3,18 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nelly Eke Okoroafo — Customer Support, Live Chat &amp; Voice Specialist</title>
+  <title>Nelly Eke Okoroafo | Customer Support, Live Chat &amp; Voice Specialist</title>
   <style>
     :root {
-      --bg: #ffffff;
+      --bg: #f8fafc;
       --surface: #ffffff;
-      --wine: #581129;
-      --wine-tint: #fdf7f9;
-      --wine-border: #e8ccd5;
-      --wine-hover: #f9ebef;
-      --text: #1c1917;
-      --muted: #57534e;
-      --border: #e7e5e4;
+      --navy: #0f172a;
+      --navy-soft: #1e293b;
+      --purple: #6d28d9;
+      --purple-soft: #f5f3ff;
+      --purple-border: #ddd6fe;
+      --purple-hover: #ede9fe;
+      --purple-light: #e9d5ff;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
     }
 
     * {
@@ -27,104 +32,111 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Top solid deep wine accent bar */
     .top-stripe {
-      height: 5px;
-      background-color: var(--wine);
+      height: 4px;
+      background: linear-gradient(90deg, #0f172a 0%, #6d28d9 100%);
     }
 
     .container {
-      max-width: 860px;
+      max-width: 820px;
       margin: 0 auto;
-      padding: 36px 20px 80px;
+      padding: 40px 20px 72px;
     }
 
-    /* Hero Card */
+    /* Header */
     header {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 10px;
       overflow: hidden;
-      margin-bottom: 36px;
+      margin-bottom: 44px;
     }
 
     .hero-top {
-      background-color: var(--wine);
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
       color: #ffffff;
-      padding: 32px 34px 28px;
+      padding: 30px 34px 30px;
     }
 
-    .role-pill {
-      display: inline-block;
+    .portfolio-kicker {
       font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: lowercase;
+      color: #94a3b8;
+      margin-bottom: 10px;
+    }
+
+    .role-line {
+      font-size: 13px;
       font-weight: 600;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: #ffffff;
-      background: rgba(255, 255, 255, 0.14);
-      padding: 4px 10px;
-      border-radius: 5px;
-      margin-bottom: 12px;
+      color: var(--purple-light);
+      margin-bottom: 6px;
     }
 
     h1 {
       font-size: 30px;
       font-weight: 700;
       letter-spacing: -0.02em;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
     .summary {
       font-size: 15.5px;
-      color: rgba(255, 255, 255, 0.9);
-      max-width: 680px;
+      color: #e2e8f0;
+      max-width: 660px;
       line-height: 1.65;
     }
 
     .summary strong {
       color: #ffffff;
-      font-weight: 700;
+      font-weight: 600;
     }
 
     .hero-bottom {
-      padding: 22px 34px 28px;
+      padding: 20px 34px 24px;
     }
 
     .contact-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 10px 18px;
+      gap: 10px 16px;
       font-size: 14px;
-      padding-bottom: 20px;
+      padding-bottom: 18px;
       border-bottom: 1px solid var(--border);
-      margin-bottom: 20px;
     }
 
-    .contact-bar span {
+    .contact-bar a {
       color: var(--text);
-      font-weight: 500;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-bar a:hover {
+      color: var(--purple);
+      text-decoration: underline;
     }
 
     .copy-link {
-      background: var(--wine-tint);
-      border: 1px solid var(--wine-border);
-      border-radius: 6px;
-      padding: 4px 11px;
-      font-size: 13px;
+      background: var(--purple-soft);
+      border: 1px solid var(--purple-border);
+      border-radius: 5px;
+      padding: 3px 10px;
+      font-size: 12.5px;
       font-weight: 600;
       font-family: inherit;
       cursor: pointer;
-      color: var(--wine);
+      color: var(--purple);
       transition: background 0.15s;
     }
 
     .copy-link:hover {
-      background: var(--wine-hover);
+      background: var(--purple-hover);
     }
 
     .shift-tag {
@@ -133,88 +145,77 @@
       color: var(--muted);
     }
 
-    /* Quick Facts Strip */
-    .facts-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 12px;
+    /* Clean Inline Stat Bar */
+    .stat-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px 24px;
+      padding-top: 18px;
     }
 
-    .fact-item {
-      background: var(--wine-tint);
-      border: 1px solid var(--wine-border);
-      border-left: 3px solid var(--wine);
-      border-radius: 8px;
-      padding: 13px 15px;
+    .stat-item {
+      flex: 1 1 150px;
     }
 
-    .fact-value {
-      font-size: 18px;
+    .stat-value {
+      font-size: 17px;
       font-weight: 700;
-      color: var(--wine);
+      color: var(--navy);
     }
 
-    .fact-label {
+    .stat-label {
       font-size: 12.5px;
       color: var(--muted);
-      margin-top: 2px;
+      margin-top: 1px;
     }
 
     /* Sections */
     section {
-      margin-bottom: 40px;
+      margin-bottom: 44px;
     }
 
     .section-header-row {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      align-items: flex-start;
+      align-items: flex-end;
       gap: 12px;
       margin-bottom: 16px;
     }
 
     h2 {
-      font-size: 19px;
+      font-size: 18.5px;
       font-weight: 700;
       letter-spacing: -0.01em;
-      color: var(--wine);
+      color: var(--navy);
       margin-bottom: 4px;
     }
 
     .section-intro {
       font-size: 14.5px;
       color: var(--muted);
-      max-width: 550px;
+      max-width: 540px;
     }
 
-    .confidentiality-badge {
-      font-size: 12px;
-      line-height: 1.4;
+    .privacy-note {
+      font-size: 12.5px;
+      line-height: 1.45;
       color: var(--muted);
-      background: var(--wine-tint);
-      border: 1px solid var(--wine-border);
-      border-left: 3px solid var(--wine);
-      border-radius: 6px;
-      padding: 7px 12px;
-      max-width: 265px;
+      max-width: 260px;
     }
 
-    .confidentiality-badge strong {
-      display: block;
-      color: var(--wine);
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+    .privacy-note strong {
+      color: var(--navy);
+      font-weight: 600;
     }
 
     /* Voice Intro Card */
     .voice-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--wine);
       border-radius: 10px;
-      padding: 24px 26px;
+      padding: 22px 26px;
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -229,29 +230,25 @@
     }
 
     .voice-header h3 {
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 700;
-      color: var(--wine);
+      color: var(--navy);
     }
 
-    .voice-badge {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--wine);
-      background: var(--wine-tint);
-      border: 1px solid var(--wine-border);
-      padding: 3px 10px;
-      border-radius: 5px;
+    .voice-meta {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--purple);
     }
 
     .voice-card p {
-      font-size: 14.5px;
+      font-size: 14px;
       color: var(--muted);
     }
 
     audio {
       width: 100%;
-      height: 40px;
+      height: 38px;
       margin-top: 4px;
     }
 
@@ -267,8 +264,8 @@
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--muted);
-      padding: 8px 15px;
-      border-radius: 7px;
+      padding: 7px 14px;
+      border-radius: 6px;
       font-size: 13.5px;
       font-weight: 600;
       font-family: inherit;
@@ -277,27 +274,27 @@
     }
 
     .tab-btn:hover {
-      border-color: var(--wine-border);
-      color: var(--wine);
+      border-color: var(--purple-border);
+      color: var(--purple);
     }
 
     .tab-btn.active {
-      background-color: var(--wine);
+      background: var(--purple);
       color: #ffffff;
-      border-color: var(--wine);
+      border-color: var(--purple);
     }
 
-    /* Realistic Helpdesk Chat Window */
+    /* Chat Window */
     .chat-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 10px;
       overflow: hidden;
     }
 
     .chat-meta {
       padding: 13px 22px;
-      background: var(--wine-tint);
+      background: #f8fafc;
       border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
@@ -306,16 +303,16 @@
       gap: 8px;
       font-size: 13.5px;
       font-weight: 600;
-      color: var(--wine);
+      color: var(--navy);
     }
 
     .chat-outcome {
-      color: var(--wine);
-      background: #ffffff;
-      border: 1px solid var(--wine-border);
+      color: var(--green);
+      background: var(--green-soft);
+      border: 1px solid #bbf7d0;
       padding: 2px 9px;
       border-radius: 5px;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
     }
 
@@ -337,15 +334,15 @@
 
     .msg-customer {
       align-self: flex-start;
-      background: var(--wine-tint);
+      background: #f8fafc;
       color: var(--text);
-      border: 1px solid var(--wine-border);
+      border: 1px solid var(--border);
       border-bottom-left-radius: 3px;
     }
 
     .msg-agent {
       align-self: flex-end;
-      background-color: var(--wine);
+      background: var(--navy);
       color: #ffffff;
       border-bottom-right-radius: 3px;
     }
@@ -362,49 +359,42 @@
 
     .case-note {
       padding: 15px 22px;
-      background: var(--wine-tint);
+      background: #f8fafc;
       border-top: 1px solid var(--border);
       font-size: 13.5px;
       color: var(--muted);
     }
 
     .case-note strong {
-      color: var(--wine);
+      color: var(--navy);
     }
 
     /* Help Article Card */
     .doc-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-top: 3px solid var(--wine);
       border-radius: 10px;
-      padding: 28px 30px;
+      padding: 26px 30px;
     }
 
     .doc-header {
       border-bottom: 1px solid var(--border);
-      padding-bottom: 16px;
-      margin-bottom: 18px;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     .doc-tag {
       display: inline-block;
       font-size: 11.5px;
       font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--wine);
-      background: var(--wine-tint);
-      border: 1px solid var(--wine-border);
-      padding: 3px 9px;
-      border-radius: 4px;
-      margin-bottom: 8px;
+      color: var(--purple);
+      margin-bottom: 6px;
     }
 
     .doc-card h3 {
-      font-size: 18px;
+      font-size: 17.5px;
       font-weight: 700;
-      color: var(--wine);
+      color: var(--navy);
     }
 
     .doc-card p {
@@ -425,19 +415,19 @@
     }
 
     .doc-card code {
-      background: var(--wine-tint);
+      background: #f8fafc;
       padding: 2px 6px;
       border-radius: 4px;
       font-size: 13px;
-      border: 1px solid var(--wine-border);
-      color: var(--wine);
+      border: 1px solid var(--border);
+      color: var(--purple);
     }
 
     .doc-callout {
-      background: var(--wine-tint);
-      border-left: 3px solid var(--wine);
+      background: #f8fafc;
+      border: 1px solid var(--border);
       padding: 13px 16px;
-      border-radius: 0 6px 6px 0;
+      border-radius: 6px;
       font-size: 14px;
       color: var(--text);
     }
@@ -459,7 +449,7 @@
     .info-box h3 {
       font-size: 16px;
       font-weight: 700;
-      color: var(--wine);
+      color: var(--navy);
       margin-bottom: 14px;
     }
 
@@ -470,13 +460,13 @@
     }
 
     .tag {
-      background: var(--wine-tint);
-      border: 1px solid var(--wine-border);
+      background: #f8fafc;
+      border: 1px solid var(--border);
       padding: 5px 11px;
       border-radius: 6px;
       font-size: 13.5px;
       font-weight: 500;
-      color: var(--wine);
+      color: var(--navy);
     }
 
     .setup-list {
@@ -498,7 +488,30 @@
     }
 
     .setup-list strong {
-      color: var(--wine);
+      color: var(--navy);
+    }
+
+    /* Grounded Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--purple);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
     }
 
     @media (max-width: 640px) {
@@ -511,7 +524,7 @@
       .msg {
         max-width: 92%;
       }
-      .confidentiality-badge {
+      .privacy-note {
         max-width: 100%;
       }
     }
@@ -525,7 +538,8 @@
     <!-- Top Summary Card -->
     <header>
       <div class="hero-top">
-        <div class="role-pill">Customer Support, Live Chat &amp; Voice Specialist</div>
+        <div class="portfolio-kicker">portfolio</div>
+        <div class="role-line">Customer Support, Live Chat &amp; Voice Specialist</div>
         <h1>Nelly Eke Okoroafo</h1>
         <p class="summary">
           6+ years of remote customer support experience across <strong>TRF Networks</strong> and <strong>LMS</strong>, handling live chat, inbound and follow-up phone calls, and CRM data operations. Proven track record maintaining a <strong>92% CSAT score</strong>, handling <strong>60+ daily chats</strong>, and keeping <strong>90%+ data accuracy</strong> across US, UK, and EU shift hours.
@@ -534,27 +548,27 @@
 
       <div class="hero-bottom">
         <div class="contact-bar">
-          <span id="emailText">nellyrolandeke@gmail.com</span>
+          <a href="mailto:nellyrolandeke@gmail.com" id="emailText">nellyrolandeke@gmail.com</a>
           <button class="copy-link" onclick="copyEmail()" id="copyBtn">Copy email</button>
           <span class="shift-tag">Lagos, Nigeria (UTC+1) · Flexible for US, UK &amp; EU Shifts</span>
         </div>
 
-        <div class="facts-grid">
-          <div class="fact-item">
-            <div class="fact-value">92% CSAT</div>
-            <div class="fact-label">60+ daily chats at TRF Networks</div>
+        <div class="stat-bar">
+          <div class="stat-item">
+            <div class="stat-value">92% CSAT</div>
+            <div class="stat-label">60+ daily chats at TRF Networks</div>
           </div>
-          <div class="fact-item">
-            <div class="fact-value">Under 30s</div>
-            <div class="fact-label">Average first response time</div>
+          <div class="stat-item">
+            <div class="stat-value">Under 30s</div>
+            <div class="stat-label">Average first response time</div>
           </div>
-          <div class="fact-item">
-            <div class="fact-value">60+ WPM</div>
-            <div class="fact-label">Live chat typing speed</div>
+          <div class="stat-item">
+            <div class="stat-value">51 WPM</div>
+            <div class="stat-label">Live chat typing speed</div>
           </div>
-          <div class="fact-item">
-            <div class="fact-value">Dual Power &amp; Net</div>
-            <div class="fact-label">Backup internet &amp; solar inverter</div>
+          <div class="stat-item">
+            <div class="stat-value">Dual Power &amp; Net</div>
+            <div class="stat-label">Backup internet &amp; solar inverter</div>
           </div>
         </div>
       </div>
@@ -568,13 +582,13 @@
       </p>
       <div class="voice-card">
         <div class="voice-header">
-          <h3>60–90 Second Audio Introduction</h3>
-          <span class="voice-badge">Clear English · Logitech H390 Noise-Cancelling Mic</span>
+          <h3>Audio Introduction (1:25)</h3>
+          <span class="voice-meta">Recorded on Logitech H390 Noise-Cancelling Mic</span>
         </div>
         <p>
-          Listen to a brief voice introduction covering my background across TRF Networks and LMS, how I handle inbound and follow-up calls, and my remote workstation setup.
+          A short voice introduction covering my experience across TRF Networks and LMS, how I handle inbound and follow-up calls, and my remote workstation setup.
         </p>
-        <audio controls preload="none">
+        <audio controls preload="metadata">
           <source src="intro.mp3" type="audio/mpeg" />
           Your browser does not support the audio player.
         </audio>
@@ -590,10 +604,9 @@
             Representative support interactions showing how I structure tone, clear explanations, and first-contact resolution across common issues.
           </p>
         </div>
-        <div class="confidentiality-badge">
-          <strong>Client Confidentiality</strong>
-          Identifying names, figures, and company details have been anonymized to protect client privacy.
-        </div>
+        <p class="privacy-note">
+          <strong>Client confidentiality:</strong> Identifying names, figures, and company details have been anonymized to protect client privacy.
+        </p>
       </div>
 
       <div class="tabs">
@@ -621,7 +634,7 @@
 
       <div class="doc-card">
         <div class="doc-header">
-          <span class="doc-tag">Help Center Guide</span>
+          <span class="doc-tag">Help Center Article</span>
           <h3>How to Sign In If You Lost Your Two-Factor Authentication Phone</h3>
         </div>
         <p>
@@ -666,6 +679,11 @@
       </div>
     </section>
 
+    <footer>
+      <span>Nelly Eke Okoroafo · Lagos, Nigeria</span>
+      <a href="mailto:nellyrolandeke@gmail.com">nellyrolandeke@gmail.com</a>
+    </footer>
+
   </div>
 
   <script>
@@ -680,7 +698,7 @@
           },
           {
             from: "agent",
-            text: "I completely understand why you're frustrated—paying for express shipping and seeing zero tracking updates right before a client meeting is stressful. Let me check directly with the courier on this right now."
+            text: "I completely understand why you're frustrated. Paying for express shipping and seeing zero tracking updates right before a client meeting is stressful. Let me check directly with the courier on this right now."
           },
           {
             from: "agent",
@@ -695,7 +713,7 @@
         messages: [
           {
             from: "customer",
-            text: "Hi, I just saw a $49 charge on my card for an annual plan I forgot to cancel. I haven't opened the app in months—can you please refund this?"
+            text: "Hi, I just saw a $49 charge on my card for an annual plan I forgot to cancel. I haven't opened the app in months. Can you please refund this?"
           },
           {
             from: "agent",
@@ -718,7 +736,7 @@
           },
           {
             from: "agent",
-            text: "No worries at all—we can get you back into your account quickly. When you first turned on two-factor login, did you happen to save the 8-digit backup recovery codes?"
+            text: "No worries at all, we can get you back into your account quickly. When you first turned on two-factor login, did you happen to save the 8-digit backup recovery codes?"
           },
           {
             from: "customer",
