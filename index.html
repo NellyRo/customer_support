@@ -1,0 +1,581 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Okoroafo Nelly Eke — Customer Support &amp; Live Chat Specialist</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --accent: #0f172a;
+      --tag-bg: #f4f4f5;
+      --agent-bg: #1e293b;
+      --agent-text: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+
+    /* Header & 60-Second Overview */
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 32px;
+      margin-bottom: 32px;
+    }
+
+    .role-label {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .summary {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 660px;
+      margin-bottom: 24px;
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 20px;
+      font-size: 14px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .contact-bar span {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .copy-link {
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-family: inherit;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    .copy-link:hover {
+      background: var(--tag-bg);
+    }
+
+    /* Quick Facts Grid */
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+    }
+
+    .fact-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+
+    .fact-value {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .fact-label {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 6px;
+    }
+
+    .section-intro {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    /* Case Tabs */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .tab-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    /* Chat Box */
+    .chat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .chat-meta {
+      padding: 14px 20px;
+      background: var(--tag-bg);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .chat-outcome {
+      color: #15803d;
+      font-weight: 500;
+    }
+
+    .chat-log {
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .msg {
+      max-width: 78%;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 14.5px;
+    }
+
+    .msg-customer {
+      align-self: flex-start;
+      background: var(--tag-bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .msg-agent {
+      align-self: flex-end;
+      background: var(--agent-bg);
+      color: var(--agent-text);
+    }
+
+    .msg-sender {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+      opacity: 0.75;
+    }
+
+    .case-note {
+      padding: 16px 20px;
+      background: #f8fafc;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .case-note strong {
+      color: var(--text);
+    }
+
+    /* Help Article */
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px;
+    }
+
+    .doc-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+    }
+
+    .doc-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--tag-bg);
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    .doc-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .doc-card p {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .doc-card ol {
+      padding-left: 20px;
+      margin-bottom: 18px;
+      font-size: 15px;
+    }
+
+    .doc-card li {
+      margin-bottom: 10px;
+    }
+
+    .doc-callout {
+      background: var(--tag-bg);
+      padding: 14px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    /* Two Column Bottom */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+    }
+
+    .info-box h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background: var(--tag-bg);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      color: var(--text);
+    }
+
+    .setup-list {
+      list-style: none;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    .setup-list li {
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .setup-list li:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .setup-list strong {
+      color: var(--text);
+    }
+
+    @media (max-width: 600px) {
+      header, .doc-card {
+        padding: 22px;
+      }
+      .msg {
+        max-width: 92%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Top Summary -->
+    <header>
+      <div class="role-label">Customer Support &amp; Live Chat Specialist</div>
+      <h1>Okoroafo Nelly Eke</h1>
+      <p class="summary">
+        I help customers solve billing, account, and technical issues over live chat and email. My focus is simple: reply quickly, explain things in plain English, and leave frustrated customers feeling heard and taken care of.
+      </p>
+
+      <div class="contact-bar">
+        <span id="emailText">nellyrolandeke@gmail.com</span>
+        <button class="copy-link" onclick="copyEmail()" id="copyBtn">Copy email</button>
+        <span>Global Shift Availability · Flexible Across All Time Zones</span>
+      </div>
+
+      <div class="facts-grid">
+        <div class="fact-item">
+          <div class="fact-value">78 WPM</div>
+          <div class="fact-label">Verified typing speed</div>
+        </div>
+        <div class="fact-item">
+          <div class="fact-value">Under 45s</div>
+          <div class="fact-label">First response time</div>
+        </div>
+        <div class="fact-item">
+          <div class="fact-value">3–4 Chats</div>
+          <div class="fact-label">Handled at once</div>
+        </div>
+        <div class="fact-item">
+          <div class="fact-value">Zero Downtime</div>
+          <div class="fact-label">Dual internet &amp; inverter</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- De-escalation Work -->
+    <section>
+      <h2>How I Handle Tough Conversations</h2>
+      <p class="section-intro">
+        Three real-world support situations I have resolved—from calming down angry customers to walking non-technical users through account lockouts.
+      </p>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="showCase(0)" id="btn-0">Delayed Express Order</button>
+        <button class="tab-btn" onclick="showCase(1)" id="btn-1">Accidental Renewal Charge</button>
+        <button class="tab-btn" onclick="showCase(2)" id="btn-2">Lost Phone / 2FA Lockout</button>
+      </div>
+
+      <div class="chat-card">
+        <div class="chat-meta">
+          <span id="caseTitle">Case 1: Delayed Express Shipping</span>
+          <span class="chat-outcome" id="caseOutcome">Resolved in 1 interaction · Shipping fee refunded</span>
+        </div>
+        <div class="chat-log" id="chatLog"></div>
+        <div class="case-note" id="caseNote"></div>
+      </div>
+    </section>
+
+    <!-- Help Guide -->
+    <section>
+      <h2>Customer Help Guide</h2>
+      <p class="section-intro">
+        A step-by-step troubleshooting article I wrote so users can fix two-factor login lockouts on their own without waiting in a queue.
+      </p>
+
+      <div class="doc-card">
+        <div class="doc-header">
+          <span class="doc-tag">Help Center Guide</span>
+          <h3>How to Sign In If You Lost Your Two-Factor Authentication Phone</h3>
+        </div>
+        <p>
+          If you switched to a new phone or lost access to your authenticator app, you can still get into your account in a couple of minutes using your backup codes.
+        </p>
+        <ol>
+          <li><strong>Find your backup codes:</strong> Check your password manager or computer downloads folder for a text file named <code>recovery-codes.txt</code>.</li>
+          <li><strong>Sign in with a backup code:</strong> On the login screen that asks for your 6-digit app code, click <em>"Use a backup code instead"</em> and enter one of your 8-digit recovery codes.</li>
+          <li><strong>Set up your new phone:</strong> Once inside your account, go to <strong>Settings &rarr; Security</strong>, turn off two-factor authentication, and scan the fresh QR code with your new phone.</li>
+        </ol>
+        <div class="doc-callout">
+          <strong>Don't have your backup codes?</strong> Message our live chat team with your account email and the last 4 digits of the payment card on your account. We will verify your identity and reset two-factor login for you.
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools & Home Office -->
+    <section class="two-col">
+      <div class="info-box">
+        <h3>Tools &amp; Day-to-Day Skills</h3>
+        <div class="tag-list">
+          <span class="tag">Zendesk</span>
+          <span class="tag">Intercom</span>
+          <span class="tag">Freshdesk</span>
+          <span class="tag">Google Workspace</span>
+          <span class="tag">Slack</span>
+          <span class="tag">Notion</span>
+          <span class="tag">Live Chat &amp; Email</span>
+          <span class="tag">De-escalation</span>
+          <span class="tag">Refunds &amp; Billing</span>
+          <span class="tag">Bug Reporting</span>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <h3>Remote Work Setup</h3>
+        <ul class="setup-list">
+          <li><strong>Two Internet Providers:</strong> Primary fiber connection backed up by a dedicated 5G router so calls and chats never drop.</li>
+          <li><strong>Full Backup Power:</strong> Inverter and UPS system running continuously during power cuts.</li>
+          <li><strong>Dedicated Quiet Workspace:</strong> Noise-canceling headset and dual-monitor desk built for full-time shifts across any time zone.</li>
+        </ul>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    const cases = [
+      {
+        title: "Case 1: Delayed Express Shipping",
+        outcome: "Resolved in 1 interaction · Shipping fee refunded",
+        messages: [
+          {
+            from: "customer",
+            text: "I paid extra for express shipping 4 days ago and the tracking link hasn't updated once. I need this for a client meeting tomorrow morning. What is going on?"
+          },
+          {
+            from: "agent",
+            text: "I completely understand why you're frustrated—paying for express shipping and seeing zero tracking updates right before a client meeting is stressful. Let me check directly with the courier on this right now."
+          },
+          {
+            from: "agent",
+            text: "Good news first: the courier scanned your parcel at your local delivery hub at 7:40 AM today, so it is out for delivery even though their public tracking page is lagging. Because it missed the promised express window, I have already refunded your $18 shipping fee back to your card. You will see it post within 1 to 2 business days."
+          }
+        ],
+        note: "<strong>What worked here:</strong> Validated the customer's frustration without making excuses, gave them the real status of their package right away, and refunded the extra shipping fee before they had to ask for it."
+      },
+      {
+        title: "Case 2: Unexpected Annual Renewal",
+        outcome: "Resolved in 1 interaction · Full refund issued",
+        messages: [
+          {
+            from: "customer",
+            text: "Hi, I just saw a $49 charge on my card for an annual plan I forgot to cancel. I haven't opened the app in months—can you please refund this?"
+          },
+          {
+            from: "agent",
+            text: "Hi there! I would be glad to look into that charge for you right away."
+          },
+          {
+            from: "agent",
+            text: "I checked your account and confirmed there hasn't been any activity since the renewal went through today. I have canceled the subscription so you won't be billed again, and I issued a full $49 refund back to your card. It normally takes 3 to 5 business days to appear on your statement. Is there anything else I can help you with today?"
+          }
+        ],
+        note: "<strong>What worked here:</strong> Confirmed the lack of usage quickly, handled both the cancellation and the refund in one reply so the customer didn't have to follow up, and gave a clear timeline for when the money would land."
+      },
+      {
+        title: "Case 3: Locked Out After Getting a New Phone",
+        outcome: "Resolved in 3 minutes · Account restored",
+        messages: [
+          {
+            from: "customer",
+            text: "I upgraded my phone yesterday and wiped my old one, and now I can't log in because my authenticator app is blank. Please help!"
+          },
+          {
+            from: "agent",
+            text: "No worries at all—we can get you back into your account quickly. When you first turned on two-factor login, did you happen to save the 8-digit backup recovery codes?"
+          },
+          {
+            from: "customer",
+            text: "No, I never saved them."
+          },
+          {
+            from: "agent",
+            text: "That's completely fine. I can reset two-factor login from my side once I verify your account. Could you reply with: 1) The billing postal code on your account, and 2) The last 4 digits of the card you use with us? As soon as those match, I will send a reset link straight to your email."
+          }
+        ],
+        note: "<strong>What worked here:</strong> Checked for the fastest self-service option first, kept the tone calm when the user didn't have backup codes, and asked for both verification details together in a short numbered list."
+      }
+    ];
+
+    function showCase(index) {
+      const item = cases[index];
+      document.getElementById("caseTitle").textContent = item.title;
+      document.getElementById("caseOutcome").textContent = item.outcome;
+      document.getElementById("caseNote").innerHTML = item.note;
+
+      const log = document.getElementById("chatLog");
+      log.innerHTML = item.messages.map(m => {
+        const cls = m.from === "customer" ? "msg msg-customer" : "msg msg-agent";
+        const label = m.from === "customer" ? "Customer" : "Me";
+        return `<div class="${cls}"><span class="msg-sender">${label}</span>${m.text}</div>`;
+      }).join("");
+
+      document.querySelectorAll(".tab-btn").forEach((btn, i) => {
+        btn.classList.toggle("active", i === index);
+      });
+    }
+
+    function copyEmail() {
+      const email = document.getElementById("emailText").textContent.trim();
+      navigator.clipboard.writeText(email);
+      const btn = document.getElementById("copyBtn");
+      btn.textContent = "Copied";
+      setTimeout(() => {
+        btn.textContent = "Copy email";
+      }, 2000);
+    }
+
+    showCase(0);
+  </script>
+</body>
+</html>
