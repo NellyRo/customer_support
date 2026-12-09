@@ -1,9 +1,9 @@
- <!DOCTYPE html>
+  <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Okoroafo Nelly Eke — Customer Support &amp; Live Chat Specialist</title>
+  <title>Nelly Eke Okoroafo — Customer Support, Live Chat &amp; Voice Specialist</title>
   <style>
     :root {
       --bg: #fafafa;
@@ -65,7 +65,7 @@
     .summary {
       font-size: 16px;
       color: var(--muted);
-      max-width: 660px;
+      max-width: 680px;
       margin-bottom: 24px;
     }
 
@@ -73,16 +73,22 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 12px 20px;
+      gap: 10px 18px;
       font-size: 14px;
       padding-bottom: 24px;
       border-bottom: 1px solid var(--border);
       margin-bottom: 24px;
     }
 
-    .contact-bar span {
+    .contact-bar span,
+    .contact-bar a {
       color: var(--text);
       font-weight: 500;
+      text-decoration: none;
+    }
+
+    .contact-bar a:hover {
+      text-decoration: underline;
     }
 
     .copy-link {
@@ -103,8 +109,8 @@
     /* Quick Facts Grid */
     .facts-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 14px;
     }
 
     .fact-item {
@@ -142,6 +148,50 @@
       font-size: 15px;
       color: var(--muted);
       margin-bottom: 20px;
+    }
+
+    /* Voice Intro Card */
+    .voice-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .voice-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .voice-header h3 {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .voice-badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--tag-bg);
+      padding: 3px 9px;
+      border-radius: 4px;
+    }
+
+    .voice-card p {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    audio {
+      width: 100%;
+      height: 40px;
+      margin-top: 4px;
     }
 
     /* Case Tabs */
@@ -357,7 +407,7 @@
     }
 
     @media (max-width: 600px) {
-      header, .doc-card {
+      header, .doc-card, .voice-card {
         padding: 22px;
       }
       .msg {
@@ -371,54 +421,75 @@
 
     <!-- Top Summary -->
     <header>
-      <div class="role-label">Customer Support &amp; Live Chat Specialist</div>
-      <h1>Okoroafo Nelly Eke</h1>
+      <div class="role-label">Customer Support, Live Chat &amp; Voice Specialist</div>
+      <h1>Nelly Eke Okoroafo</h1>
       <p class="summary">
-        I help customers solve billing, account, and technical issues over live chat and email. My focus is simple: reply quickly, explain things in plain English, and leave frustrated customers feeling heard and taken care of.
+        6+ years of remote customer support experience across <strong>TRF Networks</strong> and <strong>LMS</strong>, handling live chat, inbound and follow-up phone calls, and CRM data operations. Proven track record maintaining a <strong>92% CSAT score</strong>, handling <strong>60+ daily chats</strong>, and keeping <strong>90%+ data accuracy</strong> across US, UK, and EU shift hours.
       </p>
 
       <div class="contact-bar">
         <span id="emailText">nellyrolandeke@gmail.com</span>
         <button class="copy-link" onclick="copyEmail()" id="copyBtn">Copy email</button>
-        <span>Global Shift Availability · Flexible Across All Time Zones</span>
+        <span>Global Shift Availability (US, UK &amp; EU)</span>
       </div>
 
       <div class="facts-grid">
         <div class="fact-item">
-          <div class="fact-value">78 WPM</div>
-          <div class="fact-label">Verified typing speed</div>
+          <div class="fact-value">92% CSAT</div>
+          <div class="fact-label">60+ daily chats at TRF Networks</div>
         </div>
         <div class="fact-item">
-          <div class="fact-value">Under 45s</div>
-          <div class="fact-label">First response time</div>
+          <div class="fact-value">Under 30s</div>
+          <div class="fact-label">Average first response time</div>
         </div>
         <div class="fact-item">
-          <div class="fact-value">3–4 Chats</div>
-          <div class="fact-label">Handled at once</div>
+          <div class="fact-value">60+ WPM</div>
+          <div class="fact-label">Live chat typing speed</div>
         </div>
         <div class="fact-item">
-          <div class="fact-value">Zero Downtime</div>
-          <div class="fact-label">Dual internet &amp; inverter</div>
+          <div class="fact-value">Dual Power &amp; Net</div>
+          <div class="fact-label">Backup internet &amp; solar inverter</div>
         </div>
       </div>
     </header>
 
-    <!-- De-escalation Work -->
+    <!-- Voice & Phone Support -->
     <section>
-      <h2>How I Handle Tough Conversations</h2>
+      <h2>Voice &amp; Phone Support</h2>
       <p class="section-intro">
-        Three real-world support situations I have resolved—from calming down angry customers to walking non-technical users through account lockouts.
+        Experienced handling inbound customer calls and outbound follow-ups via Aircall alongside live chat queues.
+      </p>
+      <div class="voice-card">
+        <div class="voice-header">
+          <h3>60–90 Second Audio Introduction</h3>
+          <span class="voice-badge">Clear English · Noise-Cancelling Logitech H390</span>
+        </div>
+        <p>
+          Listen to a brief voice introduction covering my background across TRF Networks and LMS, how I handle inbound and follow-up calls, and my remote workstation setup.
+        </p>
+        <audio controls preload="none">
+          <source src="intro.mp3" type="audio/mpeg" />
+          Your browser does not support the audio player.
+        </audio>
+      </div>
+    </section>
+
+    <!-- Sample Support Scenarios -->
+    <section>
+      <h2>Sample Support Scenarios</h2>
+      <p class="section-intro">
+        Three sample scenarios written to show how I structure tone, clear explanations, and first-contact resolution across common support issues.
       </p>
 
       <div class="tabs">
-        <button class="tab-btn active" onclick="showCase(0)" id="btn-0">Delayed Express Order</button>
-        <button class="tab-btn" onclick="showCase(1)" id="btn-1">Accidental Renewal Charge</button>
-        <button class="tab-btn" onclick="showCase(2)" id="btn-2">Lost Phone / 2FA Lockout</button>
+        <button class="tab-btn active" onclick="showCase(0)" id="btn-0">Scenario 1: Delayed Order</button>
+        <button class="tab-btn" onclick="showCase(1)" id="btn-1">Scenario 2: Renewal Refund</button>
+        <button class="tab-btn" onclick="showCase(2)" id="btn-2">Scenario 3: 2FA Lockout</button>
       </div>
 
       <div class="chat-card">
         <div class="chat-meta">
-          <span id="caseTitle">Case 1: Delayed Express Shipping</span>
+          <span id="caseTitle">Scenario 1: Delayed Express Shipping</span>
           <span class="chat-outcome" id="caseOutcome">Resolved in 1 interaction · Shipping fee refunded</span>
         </div>
         <div class="chat-log" id="chatLog"></div>
@@ -428,9 +499,9 @@
 
     <!-- Help Guide -->
     <section>
-      <h2>Customer Help Guide</h2>
+      <h2>Sample Customer Help Guide</h2>
       <p class="section-intro">
-        A step-by-step troubleshooting article I wrote so users can fix two-factor login lockouts on their own without waiting in a queue.
+        A step-by-step troubleshooting article written so users can fix two-factor login lockouts on their own without waiting in a queue.
       </p>
 
       <div class="doc-card">
@@ -458,24 +529,24 @@
         <h3>Tools &amp; Day-to-Day Skills</h3>
         <div class="tag-list">
           <span class="tag">Zendesk</span>
-          <span class="tag">Intercom</span>
+          <span class="tag">Zoho Desk</span>
           <span class="tag">Freshdesk</span>
-          <span class="tag">Google Workspace</span>
+          <span class="tag">Aircall</span>
           <span class="tag">Slack</span>
           <span class="tag">Notion</span>
           <span class="tag">Live Chat &amp; Email</span>
+          <span class="tag">Inbound &amp; Follow-Up Calls</span>
           <span class="tag">De-escalation</span>
-          <span class="tag">Refunds &amp; Billing</span>
-          <span class="tag">Bug Reporting</span>
+          <span class="tag">CRM Data Hygiene</span>
         </div>
       </div>
 
       <div class="info-box">
         <h3>Remote Work Setup</h3>
         <ul class="setup-list">
-          <li><strong>Two Internet Providers:</strong> Primary fiber connection backed up by a dedicated 5G router so calls and chats never drop.</li>
-          <li><strong>Full Backup Power:</strong> Inverter and UPS system running continuously during power cuts.</li>
-          <li><strong>Dedicated Quiet Workspace:</strong> Noise-canceling headset and dual-monitor desk built for full-time shifts across any time zone.</li>
+          <li><strong>Backup Internet &amp; Power for Reliable Shifts:</strong> Primary fiber connection with a second fiber network as a spare, backed by a solar inverter for uninterrupted power.</li>
+          <li><strong>Voice-Ready Audio:</strong> Dedicated laptop paired with a Logitech H390 USB headset with a noise-cancelling microphone for clear inbound and follow-up calls.</li>
+          <li><strong>Flexible Shift Coverage:</strong> Available across US, UK, and EU time zones, including overnight and weekend shifts.</li>
         </ul>
       </div>
     </section>
@@ -485,7 +556,7 @@
   <script>
     const cases = [
       {
-        title: "Case 1: Delayed Express Shipping",
+        title: "Scenario 1: Delayed Express Shipping",
         outcome: "Resolved in 1 interaction · Shipping fee refunded",
         messages: [
           {
@@ -501,10 +572,10 @@
             text: "Good news first: the courier scanned your parcel at your local delivery hub at 7:40 AM today, so it is out for delivery even though their public tracking page is lagging. Because it missed the promised express window, I have already refunded your $18 shipping fee back to your card. You will see it post within 1 to 2 business days."
           }
         ],
-        note: "<strong>What worked here:</strong> Validated the customer's frustration without making excuses, gave them the real status of their package right away, and refunded the extra shipping fee before they had to ask for it."
+        note: "<strong>What I did and why:</strong> Validated the customer's frustration without making excuses, checked the real carrier status right away, and refunded the extra shipping fee before they had to ask for it."
       },
       {
-        title: "Case 2: Unexpected Annual Renewal",
+        title: "Scenario 2: Unexpected Annual Renewal",
         outcome: "Resolved in 1 interaction · Full refund issued",
         messages: [
           {
@@ -520,10 +591,10 @@
             text: "I checked your account and confirmed there hasn't been any activity since the renewal went through today. I have canceled the subscription so you won't be billed again, and I issued a full $49 refund back to your card. It normally takes 3 to 5 business days to appear on your statement. Is there anything else I can help you with today?"
           }
         ],
-        note: "<strong>What worked here:</strong> Confirmed the lack of usage quickly, handled both the cancellation and the refund in one reply so the customer didn't have to follow up, and gave a clear timeline for when the money would land."
+        note: "<strong>What I did and why:</strong> Confirmed the lack of usage quickly, handled both the cancellation and the refund in one reply so the customer didn't have to follow up, and gave a clear timeline for when the refund would land."
       },
       {
-        title: "Case 3: Locked Out After Getting a New Phone",
+        title: "Scenario 3: Locked Out After Getting a New Phone",
         outcome: "Resolved in 3 minutes · Account restored",
         messages: [
           {
@@ -543,7 +614,7 @@
             text: "That's completely fine. I can reset two-factor login from my side once I verify your account. Could you reply with: 1) The billing postal code on your account, and 2) The last 4 digits of the card you use with us? As soon as those match, I will send a reset link straight to your email."
           }
         ],
-        note: "<strong>What worked here:</strong> Checked for the fastest self-service option first, kept the tone calm when the user didn't have backup codes, and asked for both verification details together in a short numbered list."
+        note: "<strong>What I did and why:</strong> Checked for the fastest self-service option first, kept the tone calm when the user didn't have backup codes, and asked for both verification details together in a short numbered list."
       }
     ];
 
@@ -556,7 +627,7 @@
       const log = document.getElementById("chatLog");
       log.innerHTML = item.messages.map(m => {
         const cls = m.from === "customer" ? "msg msg-customer" : "msg msg-agent";
-        const label = m.from === "customer" ? "Customer" : "Me";
+        const label = m.from === "customer" ? "Customer" : "Nelly (Support)";
         return `<div class="${cls}"><span class="msg-sender">${label}</span>${m.text}</div>`;
       }).join("");
 
