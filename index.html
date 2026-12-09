@@ -6,17 +6,20 @@
   <title>Nelly Eke Okoroafo — Customer Support, Live Chat &amp; Voice Specialist</title>
   <style>
     :root {
-      --bg: #f1f5f9;
+      --bg: #f6f2fa;
       --surface: #ffffff;
-      --navy: #0f172a;
-      --navy-soft: #1e293b;
-      --blue: #2563eb;
-      --blue-soft: #eff6ff;
+      --wine: #3b0764;
+      --wine-soft: #4c0519;
+      --purple: #6d28d9;
+      --purple-soft: #f5f3ff;
+      --purple-border: #ddd6fe;
+      --purple-hover: #ede9fe;
+      --purple-light: #e9d5ff;
       --green: #15803d;
       --green-soft: #f0fdf4;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
+      --text: #271033;
+      --muted: #584366;
+      --border: #e5dcf0;
     }
 
     * {
@@ -36,7 +39,7 @@
     /* Top subtle accent bar */
     .top-stripe {
       height: 5px;
-      background: linear-gradient(90deg, #0f172a 0%, #2563eb 100%);
+      background: linear-gradient(90deg, #4c0519 0%, #6d28d9 100%);
     }
 
     .container {
@@ -51,12 +54,12 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      box-shadow: 0 2px 6px rgba(59, 7, 100, 0.05);
       margin-bottom: 36px;
     }
 
     .hero-top {
-      background: var(--navy);
+      background: linear-gradient(135deg, #3b0764 0%, #4c0519 100%);
       color: #ffffff;
       padding: 32px 34px 28px;
     }
@@ -67,8 +70,8 @@
       font-weight: 600;
       letter-spacing: 0.05em;
       text-transform: uppercase;
-      color: #93c5fd;
-      background: rgba(255, 255, 255, 0.08);
+      color: var(--purple-light);
+      background: rgba(255, 255, 255, 0.12);
       padding: 4px 10px;
       border-radius: 5px;
       margin-bottom: 12px;
@@ -83,7 +86,7 @@
 
     .summary {
       font-size: 15.5px;
-      color: #cbd5e1;
+      color: #f3e8ff;
       max-width: 680px;
       line-height: 1.65;
     }
@@ -114,20 +117,20 @@
     }
 
     .copy-link {
-      background: var(--blue-soft);
-      border: 1px solid #bfdbfe;
+      background: var(--purple-soft);
+      border: 1px solid var(--purple-border);
       border-radius: 6px;
       padding: 4px 11px;
       font-size: 13px;
       font-weight: 600;
       font-family: inherit;
       cursor: pointer;
-      color: var(--blue);
+      color: var(--purple);
       transition: background 0.15s;
     }
 
     .copy-link:hover {
-      background: #dbeafe;
+      background: var(--purple-hover);
     }
 
     .shift-tag {
@@ -144,9 +147,9 @@
     }
 
     .fact-item {
-      background: #f8fafc;
+      background: #faf7fd;
       border: 1px solid var(--border);
-      border-left: 3px solid var(--blue);
+      border-left: 3px solid var(--purple);
       border-radius: 8px;
       padding: 13px 15px;
     }
@@ -154,7 +157,7 @@
     .fact-value {
       font-size: 18px;
       font-weight: 700;
-      color: var(--navy);
+      color: var(--wine);
     }
 
     .fact-label {
@@ -181,14 +184,14 @@
       font-size: 19px;
       font-weight: 700;
       letter-spacing: -0.01em;
-      color: var(--navy);
+      color: var(--wine);
       margin-bottom: 4px;
     }
 
     .section-intro {
       font-size: 14.5px;
       color: var(--muted);
-      max-width: 560px;
+      max-width: 550px;
     }
 
     .confidentiality-badge {
@@ -197,15 +200,15 @@
       color: var(--muted);
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 3px solid #64748b;
+      border-left: 3px solid var(--wine-soft);
       border-radius: 6px;
       padding: 7px 12px;
-      max-width: 250px;
+      max-width: 265px;
     }
 
     .confidentiality-badge strong {
       display: block;
-      color: var(--navy);
+      color: var(--wine);
       font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.04em;
@@ -215,10 +218,10 @@
     .voice-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--navy);
+      border-left: 4px solid var(--purple);
       border-radius: 10px;
       padding: 24px 26px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+      box-shadow: 0 1px 3px rgba(59, 7, 100, 0.04);
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -235,14 +238,15 @@
     .voice-header h3 {
       font-size: 16px;
       font-weight: 700;
-      color: var(--navy);
+      color: var(--wine);
     }
 
     .voice-badge {
       font-size: 12px;
       font-weight: 600;
-      color: var(--blue);
-      background: var(--blue-soft);
+      color: var(--purple);
+      background: var(--purple-soft);
+      border: 1px solid var(--purple-border);
       padding: 3px 10px;
       border-radius: 5px;
     }
@@ -280,14 +284,14 @@
     }
 
     .tab-btn:hover {
-      border-color: #cbd5e1;
-      color: var(--navy);
+      border-color: var(--purple-border);
+      color: var(--purple);
     }
 
     .tab-btn.active {
-      background: var(--navy);
+      background: var(--purple);
       color: #ffffff;
-      border-color: var(--navy);
+      border-color: var(--purple);
     }
 
     /* Realistic Helpdesk Chat Window */
@@ -296,12 +300,12 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      box-shadow: 0 2px 5px rgba(59, 7, 100, 0.04);
     }
 
     .chat-meta {
       padding: 13px 22px;
-      background: #f8fafc;
+      background: #faf7fd;
       border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
@@ -310,7 +314,7 @@
       gap: 8px;
       font-size: 13.5px;
       font-weight: 600;
-      color: var(--navy);
+      color: var(--wine);
     }
 
     .chat-outcome {
@@ -341,7 +345,7 @@
 
     .msg-customer {
       align-self: flex-start;
-      background: #f1f5f9;
+      background: #faf7fd;
       color: var(--text);
       border: 1px solid var(--border);
       border-bottom-left-radius: 3px;
@@ -349,7 +353,7 @@
 
     .msg-agent {
       align-self: flex-end;
-      background: var(--navy-soft);
+      background: var(--wine);
       color: #ffffff;
       border-bottom-right-radius: 3px;
     }
@@ -361,29 +365,29 @@
       text-transform: uppercase;
       letter-spacing: 0.04em;
       margin-bottom: 4px;
-      opacity: 0.72;
+      opacity: 0.78;
     }
 
     .case-note {
       padding: 15px 22px;
-      background: #f8fafc;
+      background: #faf7fd;
       border-top: 1px solid var(--border);
       font-size: 13.5px;
       color: var(--muted);
     }
 
     .case-note strong {
-      color: var(--navy);
+      color: var(--wine);
     }
 
     /* Help Article Card */
     .doc-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-top: 3px solid var(--blue);
+      border-top: 3px solid var(--wine-soft);
       border-radius: 10px;
       padding: 28px 30px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+      box-shadow: 0 1px 3px rgba(59, 7, 100, 0.04);
     }
 
     .doc-header {
@@ -398,8 +402,9 @@
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.04em;
-      color: var(--blue);
-      background: var(--blue-soft);
+      color: var(--purple);
+      background: var(--purple-soft);
+      border: 1px solid var(--purple-border);
       padding: 3px 9px;
       border-radius: 4px;
       margin-bottom: 8px;
@@ -408,7 +413,7 @@
     .doc-card h3 {
       font-size: 18px;
       font-weight: 700;
-      color: var(--navy);
+      color: var(--wine);
     }
 
     .doc-card p {
@@ -429,16 +434,17 @@
     }
 
     .doc-card code {
-      background: #f1f5f9;
+      background: #faf7fd;
       padding: 2px 6px;
       border-radius: 4px;
       font-size: 13px;
-      border: 1px solid var(--border);
+      border: 1px solid var(--purple-border);
+      color: var(--purple);
     }
 
     .doc-callout {
-      background: #f8fafc;
-      border-left: 3px solid var(--navy);
+      background: #faf7fd;
+      border-left: 3px solid var(--wine-soft);
       padding: 13px 16px;
       border-radius: 0 6px 6px 0;
       font-size: 14px;
@@ -457,13 +463,13 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 24px 26px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+      box-shadow: 0 1px 3px rgba(59, 7, 100, 0.04);
     }
 
     .info-box h3 {
       font-size: 16px;
       font-weight: 700;
-      color: var(--navy);
+      color: var(--wine);
       margin-bottom: 14px;
     }
 
@@ -474,13 +480,13 @@
     }
 
     .tag {
-      background: #f8fafc;
-      border: 1px solid var(--border);
+      background: #faf7fd;
+      border: 1px solid var(--purple-border);
       padding: 5px 11px;
       border-radius: 6px;
       font-size: 13.5px;
       font-weight: 500;
-      color: var(--navy);
+      color: var(--wine);
     }
 
     .setup-list {
@@ -502,7 +508,7 @@
     }
 
     .setup-list strong {
-      color: var(--navy);
+      color: var(--wine);
     }
 
     @media (max-width: 640px) {
@@ -591,12 +597,12 @@
         <div>
           <h2>Sample Support Scenarios</h2>
           <p class="section-intro">
-            Three sample scenarios showing how I structure tone, clear explanations, and first-contact resolution across common support issues.
+            Representative support interactions showing how I structure tone, clear explanations, and first-contact resolution across common issues.
           </p>
         </div>
         <div class="confidentiality-badge">
           <strong>Client Confidentiality</strong>
-          All details are fictionalized. No real customer data or employer tickets are shared.
+          Identifying names, figures, and company details have been anonymized to protect client privacy.
         </div>
       </div>
 
